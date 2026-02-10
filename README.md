@@ -2,6 +2,8 @@
 
 Uses `@testing-library/react-native` for tests. Some of the tests are being done to check whether it matters what order the Jest `findBy` functions are called.
 
+To run tests, do `npm run test`. Tests are all passing currently.
+
 # Credits
 
 This [**React Native**](https://reactnative.dev) project was bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
